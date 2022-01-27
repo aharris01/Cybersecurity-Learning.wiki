@@ -20,9 +20,20 @@
 ## Incident Monitoring and Security Alerts
 * SIEM solutions are able to identify all entities of the IT environment
     * Allows SIEM technology to monitor for security incidents across all connected users, devices, and applications
-    * Also classifying abnormal behavior as it is detected in the network.
+    * Also classifying abnormal behavior as it is detected in the network
 * Using customizable, predefined correlation rules, administrators can be alerted immediately and take action
 
 # Benefits of SIEM
 * Advanced real-time threat recognition
     * Active monitoring solutions across the entire infrastructure reduces lead time required to identify and react to potential network threats and vulnerabilities
+* Regulatory compliance auditing
+    * Enables centralized compliance auditing and reporting across an entire business infrastructure
+    * Advanced automation streamlines collection and analysis of system logs and security events while meeting strict compliance reporting standards
+* AI-driven automation
+    * Solutions integrate with Security Orchestration, Automation and Response (SOAR) capabilities
+    * Using deep machine learning that automatically adapts to network behavior, solutions can handle complex threat identification and incident response protocols
+* Improved organization efficiency
+    * Teams can communicate and collaborate efficiently when responding to perceived events and security incidents
+* Detecting Advanced and Unknown Threats
+    * SIEM can mitigate against modern-day security breaches such as:
+        * Insider threats - Attacks from individuals with authorized access to company networks and digital assets. Could be result of compromised credentials
