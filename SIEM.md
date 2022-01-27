@@ -22,3 +22,7 @@
     * Allows SIEM technology to monitor for security incidents across all connected users, devices, and applications
     * Also classifying abnormal behavior as it is detected in the network.
 * Using customizable, predefined correlation rules, administrators can be alerted immediately and take action
+
+# Benefits of SIEM
+* Advanced real-time threat recognition
+    * Active monitoring solutions across the entire infrastructure reduces lead time required to identify and react to potential network threats and vulnerabilities
