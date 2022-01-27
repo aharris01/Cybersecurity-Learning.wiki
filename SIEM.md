@@ -49,5 +49,5 @@
 * Monitoring Users and Applications
     * SIEM solutions track all network activity across all users, devices, and applications, improving transparency across the entire infrastructure and detecting threats regardless of where digital assets and services are being accessed
 
-&NewLine
 # Tools and features involved in SIEM solutions
+<br><br/>
