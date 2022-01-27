@@ -41,3 +41,13 @@
         * SQL Injections - Malicious code executed via a compromised webpage or application designed to bypass security measured and add, modify, or delete records in an SQL database
         * DDoS Attacks - A Distributed-Denial-of-Service attack to bombard networks and systems w/ unmanageable levels of traffic, degrading performance of websites and servers until they are unusable
         * Data exfiltration - Data theft or extrusion is commonly achieved by taking advantage of common or easy-to-crack passwords on network assets, or through the use of an Advanced Persistent Threat, or APT
+* Conducting Forensic Investigations
+    * SIEM solutions allow efficient collection and analysis of log data from all digital assets in one place. 
+    * Gives the ability to recreate past incidents or analyze new ones to investigate suspicious activity and implement more effective security processes
+* Assessing and Reporting on Compliance
+    * SIEM solutions reduce the resource expenditures required to manage compliance auditing and reporting by providing real-time audits and on-demand reporting of regulatory compliance when needed
+* Monitoring Users and Applications
+    * SIEM solutions track all network activity across all users, devices, and applications, improving transparency across the entire infrastructure and detecting threats regardless of where digital assets and services are being accessed
+
+&NewLine
+# Tools and features involved in SIEM solutions
