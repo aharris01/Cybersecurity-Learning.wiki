@@ -50,5 +50,8 @@
     * SIEM solutions track all network activity across all users, devices, and applications, improving transparency across the entire infrastructure and detecting threats regardless of where digital assets and services are being accessed
 
 # Tools and features involved in SIEM solutions
-<br><br/>
-something
+## Log Data Management
+* Foundation of Security Information and Event Management
+    * Real time collection, analysis and correlation maximizes productivity and efficiency
+## Network Visibility
+* 
