@@ -37,3 +37,7 @@
 * Detecting Advanced and Unknown Threats
     * SIEM can mitigate against modern-day security breaches such as:
         * Insider threats - Attacks from individuals with authorized access to company networks and digital assets. Could be result of compromised credentials
+        * Phishing attacks - Social engineering attacks hiding as trusted entities. Often used to steal user data, login credentials, financial information, or other sensitive info
+        * SQL Injections - Malicious code executed via a compromised webpage or application designed to bypass security measured and add, modify, or delete records in an SQL database
+        * DDoS Attacks - A Distributed-Denial-of-Service attack to bombard networks and systems w/ unmanageable levels of traffic, degrading performance of websites and servers until they are unusable
+        * Data exfiltration - Data theft or extrusion is commonly achieved by taking advantage of common or easy-to-crack passwords on network assets, or through the use of an Advanced Persistent Threat, or APT
