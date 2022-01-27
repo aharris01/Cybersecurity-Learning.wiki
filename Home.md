@@ -1,0 +1,1 @@
+# This is just a way for me to journal what I learn about cybersecurity concepts so you can just ignore it 
